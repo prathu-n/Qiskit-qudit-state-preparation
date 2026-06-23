@@ -13,4 +13,4 @@ The primary goal of this project is to develop a quantum circuit in Qiskit that 
 This project initializes a random multi qudit state, and then embeds it into qubits by using a larger hilbert space for the embedding.
 Then, the state is prepared and a transpiled circuit is outputted.
 
-Exmaples are given for a 2 qubit state and a 2 qubit, 1 qutrit state.
+Examples are given for a 2 qubit state and a 2 qubit, 1 qutrit state.
